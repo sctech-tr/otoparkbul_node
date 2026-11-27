@@ -2,13 +2,13 @@
   "name": "otoparkbul",
   "version": "1.0.0",
   "description": "OtoparkBul",
-  "homepage": "https://github.com/sctech-tr/otoparkbul#readme",
+  "homepage": "https://github.com/sctech-tr/otoparkbul_node#readme",
   "bugs": {
-    "url": "https://github.com/sctech-tr/otoparkbul/issues"
+    "url": "https://github.com/sctech-tr/otoparkbul_node/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sctech-tr/otoparkbul.git"
+    "url": "git+https://github.com/sctech-tr/otoparkbul_node.git"
   },
   "license": "MIT",
   "author": "sc",
